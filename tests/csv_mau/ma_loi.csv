@@ -1,0 +1,8 @@
+ma_loi,ten_loi,ma_tram_phat_sinh,muc_do,huong_xu_ly
+L-01,Linh kiện đầu vào không đạt,T1,nhẹ,trả nhà cung cấp
+L-02,"Động cơ kêu, rung",T2,nặng,tháo lắp lại
+L-03,Đấu dây sai,T2,nặng,đấu lại
+L-04,"Cánh quạt đảo, chạm lồng",T3,nhẹ,căn chỉnh lại
+L-05,Không đạt thử cao áp,T4,nặng,"cách ly, phân tích"
+L-06,Dòng không tải vượt chuẩn,T4,nhẹ,kiểm lại động cơ
+L-07,"Thiếu phụ kiện, sai tem",T5,nhẹ,đóng gói lại

@@ -1,0 +1,29 @@
+import os
+import sqlite3
+import pandas as pd
+
+conn = sqlite3.connect("data/mes.db")
+cur = conn.cursor()
+
+# Tắt kiểm tra khóa ngoại tạm thời để xóa và nạp lại toàn bộ các bảng không bị lỗi thứ tự
+cur.execute("PRAGMA foreign_keys = OFF;")
+
+thu_muc_csv = "data/csv_nhom"
+ds_file = [f for f in os.listdir(thu_muc_csv) if f.endswith(".csv")]
+
+for ten_file in sorted(ds_file):
+    ten_bang = ten_file.replace(".csv", "")
+    duong_dan = os.path.join(thu_muc_csv, ten_file)
+    
+    # Đọc file CSV (hỗ trợ UTF-8 có hoặc không có BOM)
+    df = pd.read_csv(duong_dan, encoding="utf-8-sig")
+    
+    # Xóa dữ liệu cũ của bảng nhưng giữ nguyên cấu trúc khóa chính/khóa ngoại của mes.db
+    cur.execute(f"DELETE FROM {ten_bang};")
+    df.to_sql(ten_bang, conn, if_exists="append", index=False)
+    print(f"Đã cập nhật bảng '{ten_bang}': {len(df)} dòng")
+
+cur.execute("PRAGMA foreign_keys = ON;")
+conn.commit()
+conn.close()
+print("\nHoàn tất cập nhật toàn bộ dữ liệu từ data/csv_nhom vào mes.db!")

@@ -1,0 +1,6 @@
+ma_san_pham,ma_tram,dac_tinh,gia_tri_danh_nghia,dung_sai_duoi,dung_sai_tren,don_vi,phuong_phap,tan_suat
+SP-001,T1,Điện trở cách điện cuộn dây,100,0,900,MΩ,Đồng hồ đo cách điện,1/50 chiếc
+SP-001,T2,Dòng không tải động cơ,0.25,-0.03,0.03,A,Ampe kìm,1/10 chiếc
+SP-001,T3,Độ đảo cánh quạt,0,0,1.5,mm,Đồng hồ so,1/20 chiếc
+SP-001,T4,Dòng rò khi thử cao áp,0,0,0.5,mA,Máy thử Hi-pot,100%
+SP-001,T5,"Đủ phụ kiện, tem seri",0,0,0,lỗi,Danh mục kiểm,100%

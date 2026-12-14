@@ -1,0 +1,13 @@
+ma_san_pham,ma_vat_tu,dinh_muc,don_vi,ty_le_hao_hut_pct,nguon_tham_khao
+SP-001,VT-001,1,bộ,1,"Giả định – nhóm kiểm chứng, thay bằng số liệu có nguồn"
+SP-001,VT-002,1,bộ,2,"Giả định – nhóm kiểm chứng, thay bằng số liệu có nguồn"
+SP-001,VT-003,1,chiếc,0,"Giả định – nhóm kiểm chứng, thay bằng số liệu có nguồn"
+SP-001,VT-004,1,bộ,0,"Giả định – nhóm kiểm chứng, thay bằng số liệu có nguồn"
+SP-002,VT-001,1,bộ,1,"Giả định – nhóm kiểm chứng, thay bằng số liệu có nguồn"
+SP-002,VT-002,1,bộ,2,"Giả định – nhóm kiểm chứng, thay bằng số liệu có nguồn"
+SP-002,VT-003,1,chiếc,0,"Giả định – nhóm kiểm chứng, thay bằng số liệu có nguồn"
+SP-002,VT-004,1,bộ,0,"Giả định – nhóm kiểm chứng, thay bằng số liệu có nguồn"
+SP-003,VT-001,1,bộ,1,"Giả định – nhóm kiểm chứng, thay bằng số liệu có nguồn"
+SP-003,VT-002,1,bộ,2,"Giả định – nhóm kiểm chứng, thay bằng số liệu có nguồn"
+SP-003,VT-003,1,chiếc,0,"Giả định – nhóm kiểm chứng, thay bằng số liệu có nguồn"
+SP-003,VT-004,1,bộ,0,"Giả định – nhóm kiểm chứng, thay bằng số liệu có nguồn"
